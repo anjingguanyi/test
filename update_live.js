@@ -105,6 +105,6 @@ const content = [
   'WWE,http://50.7.38.210:8072/Wwe/playlist.m3u8?Tid=m1edef566466e&ct=18603&tsum=658e11d4816deae0611ac7f69bc772bc&st2=1607355381&ss=352740687ca035766595d9e73c245d13',
 ].join('\n') + '\n';
 
-const OUTPUT_FILE = '50m1113.txt';
 fs.writeFileSync(path.join(__dirname, OUTPUT_FILE), content, 'utf8');
 console.log(`written ${OUTPUT_FILE}`);
+
