@@ -1,4 +1,4 @@
-﻿2.1.9代理50mc8da檔tsum70da
+﻿代理50mc8da檔tsum70da,#genre#
 民视,http://50.7.38.210:8072/ftvhd_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=70664b52411a3cc82615d4b8f95f38da
 台视,http://50.7.38.210:8072/ttv_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=70664b52411a3cc82615d4b8f95f38da
 华视,http://50.7.38.210:8072/ctshd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=70664b52411a3cc82615d4b8f95f38da
