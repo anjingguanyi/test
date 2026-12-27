@@ -1,2 +1,0 @@
-#EXTM3U
-測試頻道,http://example.com/test.m3u8
