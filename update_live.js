@@ -108,4 +108,3 @@ const content = [
 const OUTPUT_FILE = '50m1113.txt';
 fs.writeFileSync(path.join(__dirname, OUTPUT_FILE), content, 'utf8');
 console.log(`written ${OUTPUT_FILE}`);
-.
